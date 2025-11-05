@@ -1,0 +1,30 @@
+{
+    "name": "Raid the Brainrot",
+    "tree": {
+        "$className": "DataModel",
+        "ReplicatedStorage": {
+            "$className": "ReplicatedStorage",
+            "Shared": {
+                "$path": "ReplicatedStorage/Shared"
+            },
+            "Net": {
+                "$path": "ReplicatedStorage/Net"
+            }
+        },
+        "ServerScriptService": {
+            "$className": "ServerScriptService",
+            "RaidScripts": {
+                "$path": "ServerScriptService"
+            }
+        },
+        "StarterPlayer": {
+            "$className": "StarterPlayer",
+            "StarterPlayerScripts": {
+                "$className": "StarterPlayerScripts",
+                "RaidHUD": {
+                    "$path": "StarterPlayer/StarterPlayerScripts"
+                }
+            }
+        }
+    }
+}
